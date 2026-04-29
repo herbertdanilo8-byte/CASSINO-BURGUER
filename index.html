@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cassino Burgue 🎰🍔</title>
+  <link rel="stylesheet" href="DISIGN/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== WHATSAPP FLUTUANTE ===== -->
+  <a href="https://wa.me/5583999999999" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo-wrap">
+        <span class="logo-icon">🎰</span>
+        <div>
+          <h1 class="logo-title">CASSINO</h1>
+          <h1 class="logo-subtitle">BURGUER</h1>
+        </div>
+        <span class="logo-icon">🍔</span>
+      </div>
+      <div class="header-lights">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== BANNER ===== -->
+  <section class="banner">
+    <div class="banner-bg-pattern"></div>
+    <div class="banner-content">
+      <div class="banner-badge">🎰 NOVO CARDÁPIO 2025</div>
+      <h2 class="banner-title">O hambúrguer<br/><span class="gold-text">mais brabo</span><br/>da cidade</h2>
+      <p class="banner-sub">Artesanal · Suculento · Irresistível 🔥</p>
+      <a href="#categorias" class="btn-main">
+        <span>🍔</span> Peça Agora
+      </a>
+    </div>
+    <div class="banner-burger">
+      <div class="burger-visual">
+        <div class="bun-top">🍔</div>
+        <div class="burger-glow"></div>
+      </div>
+    </div>
+    <div class="banner-chips">
+      <span class="chip red">♦</span>
+      <span class="chip gold">★</span>
+      <span class="chip red">♠</span>
+      <span class="chip gold">♣</span>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIAS NAV ===== -->
+  <nav class="cat-nav" id="categorias">
+    <div class="cat-nav-inner">
+      <button class="cat-btn active" data-cat="tradicionais">🔴 Tradicionais</button>
+      <button class="cat-btn" data-cat="artesanais">🟡 Artesanais</button>
+      <button class="cat-btn" data-cat="combos-trad">🟠 Combos Trad.</button>
+      <button class="cat-btn" data-cat="combos-art">🟢 Combos Art.</button>
+      <button class="cat-btn" data-cat="extras">🟤 Extras</button>
+      <button class="cat-btn" data-cat="bebidas">🔵 Bebidas</button>
+    </div>
+  </nav>
+
+  <!-- ===== PRODUTOS ===== -->
+  <main class="produtos-section">
+
+    <!-- TRADICIONAIS -->
+    <section class="categoria active" id="tradicionais">
+      <h3 class="cat-title"><span class="dot red"></span> Tradicionais</h3>
+      <div class="cards-grid">
+        <div class="card" data-nome="Simples" data-preco="9">
+          <div class="card-emoji">🍔</div>
+          <div class="card-body">
+            <h4>Simples</h4>
+            <p>Pão, hambúrguer artesanal, alface, tomate e maionese.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 9,00</span>
+              <button class="btn-add" onclick="addToCart('Simples', 9)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-nome="X-Egg" data-preco="11">
+          <div class="card-emoji">🥚</div>
+          <div class="card-body">
+            <h4>X-Egg</h4>
+            <p>Hambúrguer, ovo frito, alface, tomate e maionese.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 11,00</span>
+              <button class="btn-add" onclick="addToCart('X-Egg', 11)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-nome="X Bacon" data-preco="11">
+          <div class="card-emoji">🥓</div>
+          <div class="card-body">
+            <h4>X Bacon</h4>
+            <p>Hambúrguer, bacon crocante, alface, tomate e maionese.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 11,00</span>
+              <button class="btn-add" onclick="addToCart('X Bacon', 11)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-nome="X Calabresa" data-preco="11">
+          <div class="card-emoji">🌶️</div>
+          <div class="card-body">
+            <h4>X Calabresa</h4>
+            <p>Hambúrguer, calabresa acebolada, alface, tomate e maionese.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 11,00</span>
+              <button class="btn-add" onclick="addToCart('X Calabresa', 11)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-nome="X Duplo Cheddar" data-preco="12">
+          <div class="card-emoji">🧀</div>
+          <div class="card-body">
+            <h4>X Duplo Cheddar</h4>
+            <p>Hambúrguer, duplo cheddar cremoso, alface, tomate e maionese.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 12,00</span>
+              <button class="btn-add" onclick="addToCart('X Duplo Cheddar', 12)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTESANAIS -->
+    <section class="categoria" id="artesanais">
+      <h3 class="cat-title"><span class="dot gold"></span> Artesanais</h3>
+      <div class="cards-grid">
+        <div class="card premium" data-nome="X-Play" data-preco="13">
+          <div class="card-badge">🎮 HIT</div>
+          <div class="card-emoji">🎮</div>
+          <div class="card-body">
+            <h4>X-Play</h4>
+            <p>Pão brioche, blend artesanal, queijo, bacon e molho especial da casa.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 13,00</span>
+              <button class="btn-add" onclick="addToCart('X-Play', 13)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card premium" data-nome="X Poker" data-preco="14">
+          <div class="card-badge">♠ POPULAR</div>
+          <div class="card-emoji">♠️</div>
+          <div class="card-body">
+            <h4>X Poker</h4>
+            <p>Blend artesanal, cheddar, cebola caramelizada, alface e tomate.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 14,00</span>
+              <button class="btn-add" onclick="addToCart('X Poker', 14)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card premium" data-nome="X Black Jack" data-preco="20">
+          <div class="card-emoji">🃏</div>
+          <div class="card-body">
+            <h4>X Black Jack</h4>
+            <p>Blend artesanal duplo, cheddar, bacon, ovo e molho secreto.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 20,00</span>
+              <button class="btn-add" onclick="addToCart('X Black Jack', 20)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card premium destaque" data-nome="X Roulette" data-preco="22">
+          <div class="card-badge">🎰 TOP</div>
+          <div class="card-emoji">🎡</div>
+          <div class="card-body">
+            <h4>X Roulette</h4>
+            <p>Blend especial, queijo brie, bacon defumado, rúcula e geleia de pimenta.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 22,00</span>
+              <button class="btn-add" onclick="addToCart('X Roulette', 22)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card premium destaque" data-nome="X Cassino" data-preco="22">
+          <div class="card-badge">👑 ESPECIAL</div>
+          <div class="card-emoji">👑</div>
+          <div class="card-body">
+            <h4>X Cassino</h4>
+            <p>O rei da casa. Blend premium, 4 queijos, bacon, ovo, picles e molho exclusivo.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 22,00</span>
+              <button class="btn-add" onclick="addToCart('X Cassino', 22)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMBOS TRADICIONAIS -->
+    <section class="categoria" id="combos-trad">
+      <h3 class="cat-title"><span class="dot orange"></span> Combos Tradicionais</h3>
+      <div class="cards-grid">
+        <div class="card combo" data-nome="Combo Individual" data-preco="20">
+          <div class="card-emoji">🍟</div>
+          <div class="card-body">
+            <h4>Combo Individual</h4>
+            <p>1 Tradicional + Batata Pequena + Refrigerante Lata.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 20,00</span>
+              <button class="btn-add" onclick="addToCart('Combo Individual', 20)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card combo" data-nome="Combo Duplo" data-preco="32">
+          <div class="card-emoji">👫</div>
+          <div class="card-body">
+            <h4>Combo Duplo</h4>
+            <p>2 Tradicionais + Batata Média + 2 Refrigerantes Lata.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 32,00</span>
+              <button class="btn-add" onclick="addToCart('Combo Duplo', 32)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card combo" data-nome="Combo Triplo" data-preco="48">
+          <div class="card-emoji">👨‍👩‍👧</div>
+          <div class="card-body">
+            <h4>Combo Triplo</h4>
+            <p>3 Tradicionais + Batata Grande + 3 Refrigerantes Lata.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 48,00</span>
+              <button class="btn-add" onclick="addToCart('Combo Triplo', 48)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMBOS ARTESANAIS -->
+    <section class="categoria" id="combos-art">
+      <h3 class="cat-title"><span class="dot green"></span> Combos Artesanais</h3>
+      <div class="cards-grid">
+        <div class="card combo premium" data-nome="Combo Individual Artesanal" data-preco="28">
+          <div class="card-emoji">⭐</div>
+          <div class="card-body">
+            <h4>Combo Individual Artesanal</h4>
+            <p>1 Artesanal + Batata Pequena + Refrigerante.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 28,00</span>
+              <button class="btn-add" onclick="addToCart('Combo Individual Artesanal', 28)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card combo premium destaque" data-nome="Combo Roleta Europeia" data-preco="40">
+          <div class="card-badge">🎡 OFERTA</div>
+          <div class="card-emoji">🎡</div>
+          <div class="card-body">
+            <h4>Combo Roleta Europeia</h4>
+            <p>2 Artesanais + Batata Média + 2 Bebidas. Melhor custo-benefício!</p>
+            <div class="card-footer">
+              <span class="preco">R$ 40,00</span>
+              <button class="btn-add" onclick="addToCart('Combo Roleta Europeia', 40)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card combo premium destaque" data-nome="Combo Roleta Francesa" data-preco="60">
+          <div class="card-badge">👑 VIP</div>
+          <div class="card-emoji">🏆</div>
+          <div class="card-body">
+            <h4>Combo Roleta Francesa</h4>
+            <p>4 Artesanais + Batata Grande + 4 Bebidas. O combo mais luxuoso!</p>
+            <div class="card-footer">
+              <span class="preco">R$ 60,00</span>
+              <button class="btn-add" onclick="addToCart('Combo Roleta Francesa', 60)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXTRAS -->
+    <section class="categoria" id="extras">
+      <h3 class="cat-title"><span class="dot brown"></span> Extras</h3>
+      <div class="cards-grid">
+        <div class="card" data-nome="Cuscuz" data-preco="12">
+          <div class="card-emoji">🫓</div>
+          <div class="card-body">
+            <h4>Cuscuz</h4>
+            <p>Calabresa, bacon, 4 queijos ou tudão. Escolha seu recheio!</p>
+            <div class="card-footer">
+              <span class="preco">R$ 12,00</span>
+              <button class="btn-add" onclick="addToCart('Cuscuz', 12)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-nome="Batata Pequena" data-preco="10">
+          <div class="card-emoji">🍟</div>
+          <div class="card-body">
+            <h4>Batata Pequena</h4>
+            <p>Batata frita crocante, porção individual.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 10,00</span>
+              <button class="btn-add" onclick="addToCart('Batata Pequena', 10)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-nome="Batata Média" data-preco="15">
+          <div class="card-emoji">🍟</div>
+          <div class="card-body">
+            <h4>Batata Média</h4>
+            <p>Batata frita crocante, porção para dois.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 15,00</span>
+              <button class="btn-add" onclick="addToCart('Batata Média', 15)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-nome="Batata Grande" data-preco="20">
+          <div class="card-emoji">🍟</div>
+          <div class="card-body">
+            <h4>Batata Grande</h4>
+            <p>Batata frita crocante, porção família.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 20,00</span>
+              <button class="btn-add" onclick="addToCart('Batata Grande', 20)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEBIDAS -->
+    <section class="categoria" id="bebidas">
+      <h3 class="cat-title"><span class="dot blue"></span> Bebidas</h3>
+      <div class="cards-grid">
+        <div class="card" data-nome="Coca Lata" data-preco="6">
+          <div class="card-emoji">🥤</div>
+          <div class="card-body">
+            <h4>Coca Lata</h4>
+            <p>Gelada e refrescante. 350ml.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 6,00</span>
+              <button class="btn-add" onclick="addToCart('Coca Lata', 6)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-nome="Guaraná 1L" data-preco="11">
+          <div class="card-emoji">🍶</div>
+          <div class="card-body">
+            <h4>Guaraná 1L</h4>
+            <p>Garrafa gelada de Guaraná. 1 litro.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 11,00</span>
+              <button class="btn-add" onclick="addToCart('Guaraná 1L', 11)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-nome="Indaiá 1L" data-preco="6">
+          <div class="card-emoji">💧</div>
+          <div class="card-body">
+            <h4>Indaiá 1L</h4>
+            <p>Água mineral natural. 1 litro.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 6,00</span>
+              <button class="btn-add" onclick="addToCart('Indaiá 1L', 6)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-nome="Indaiá 2L" data-preco="8">
+          <div class="card-emoji">💧</div>
+          <div class="card-body">
+            <h4>Indaiá 2L</h4>
+            <p>Água mineral natural. 2 litros.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 8,00</span>
+              <button class="btn-add" onclick="addToCart('Indaiá 2L', 8)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-nome="Suco" data-preco="5">
+          <div class="card-emoji">🧃</div>
+          <div class="card-body">
+            <h4>Sucos</h4>
+            <p>Vários sabores. Pergunte a disponibilidade do dia.</p>
+            <div class="card-footer">
+              <span class="preco">R$ 5,00</span>
+              <button class="btn-add" onclick="addToCart('Suco', 5)">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="footer">
+    <div class="footer-logo">🎰 CASSINO BURGUER 🍔</div>
+    <div class="footer-info">
+      <div class="footer-item">
+        <span class="footer-icon">🕕</span>
+        <div>
+          <strong>Horário</strong>
+          <p>18h às 01h · Todos os dias</p>
+        </div>
+      </div>
+      <div class="footer-item">
+        <span class="footer-icon">📍</span>
+        <div>
+          <strong>Localização</strong>
+          <p>Itabaiana – PB</p>
+        </div>
+      </div>
+      <div class="footer-item">
+        <span class="footer-icon">📲</span>
+        <div>
+          <strong>Contato</strong>
+          <p>(83) 9 9999-9999</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copy">© 2025 Cassino Burger. Feito com ❤️ e muito molho especial.</div>
+  </footer>
+
+  <!-- ===== COMANDA (CARRINHO) ===== -->
+  <div class="cart-toggle-btn" id="cartToggle" onclick="toggleCart()">
+    🧾 <span id="cartCount">0</span>
+  </div>
+
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+  <div class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h3>🧾 Sua Comanda</h3>
+      <button class="cart-close" onclick="toggleCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <span>🎰</span>
+        <p>Sua comanda está vazia!</p>
+        <small>Adicione itens do cardápio</small>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="cartTotal" class="total-val">R$ 0,00</span>
+      </div>
+      <textarea id="enderecoInput" placeholder="📍 Informe seu endereço (opcional)..." rows="2"></textarea>
+      <button class="btn-finalizar" onclick="finalizarPedido()">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Finalizar no WhatsApp
+      </button>
+      <button class="btn-limpar" onclick="limparCarrinho()">🗑️ Limpar Comanda</button>
+    </div>
+  </div>
+
+  <!-- Toast de feedback -->
+  <div class="toast" id="toast"></div>
+
+  <script src="FUNÇÃO/script.js"></script>
+</body>
+</html>
